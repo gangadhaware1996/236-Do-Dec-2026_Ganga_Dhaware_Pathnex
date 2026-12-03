@@ -1,0 +1,15 @@
+# #What I did today
+1)2 hours attended the morning class which is on EC2 setup with github.
+2)1 hour watched video in 2k speed and commented on youtube video.
+3)3 hours created AWS account and setup EC2 instance and integrated git in it.
+4)2 hours watched previous batch video.
+5)attended evening session and given introduction of myself and also talked about morning session topic.
+6)finally pushed the code of coding pratice and daily activity of  full day over the repository.
+
+
+# #Tomorrow's Task
+1)i will attend morning class.
+2)after attending the class i will  watch video again youtube and comment on the video
+3)i will watch videos of  previous batch on linux topic.
+4)i will create file of daily activity and and push code for day3.
+5)i will attend the evening session and write the code and push over the git.
