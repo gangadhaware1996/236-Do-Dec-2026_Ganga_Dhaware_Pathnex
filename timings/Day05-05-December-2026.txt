@@ -1,0 +1,17 @@
+i# #What I did today
+1)2:49 hours attended the morning class which is on Linux.today i learned some importance commands like grep,uname,whoami,df, etc.
+2)1 hourAfter some time watched video in 2k speed and commented on youtube video.
+3)2 hours watched previous batch video and learned linux important commands.
+4)1 hour written  code for day 4 and learned about the this code from chat gpt.
+5)attended evening session at 7:00pm to 7:30pm and given introduction of myself and also talked about morning session topic.
+6)finally pushed the code of coding pratice and daily activity of  full day over the repository.
+
+
+# #Tomorrow's Task
+1)i will attend morning class.
+2)after attending the class i will  watch video again youtube and comment on the video
+3)i will watch videos of  previous batch on linux topic.
+4)i will create file of daily activity and coding pratice and push code  over the git hub repository.
+5)i will attend the evening session.
+6)i will the push code for day5 over the git hub repository.
+7)i will reaad the interview quetions.
