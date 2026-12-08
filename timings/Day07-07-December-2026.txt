@@ -1,0 +1,17 @@
+# #What I did today
+1)2.30 hours attended the morning class which is on aws basic,landing zones,AWS Control tower,ec2,etc .
+2)1.5  hourAfter some time watched video in 1.5k speed and commented on youtube video.
+3)3 hours watched previous batch video and learned git and their important commands.
+4)1 hour written  code for day 7 and learned and got understand  about the this code from chat gpt.explained each and every line of code.
+5)attended evening session at 8:30pm to 9:00pm and given introduction of myself and also talked about morning session topic.
+6)finally pushed the code of coding pratice and daily activity of  full day over the git hub repository.
+
+
+# #Tomorrow's Task
+1)i will attend morning class at 8 am.
+2)after attending the class i will  watch video again youtube and comment on the video
+3)i will watch videos of  previous batch on git and aws again.
+4)i will create file of daily activity and coding pratice.
+5)i will attend the evening session 7pm to 7:30pm.
+6)i will the push code for day8 over the git hub repository.
+7)i will read the interview quetions of git hub.
